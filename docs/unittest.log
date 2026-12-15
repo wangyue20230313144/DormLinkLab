@@ -1,0 +1,245 @@
+start ability successfully.
+
+OHOS_REPORT_SUM: 12
+OHOS_REPORT_STATUS: class=RuleEngineTest
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_single_condition_triggers
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_single_condition_triggers
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_dual_condition_and_triggers
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_dual_condition_and_triggers
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_dual_condition_partial_false_not_trigger
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_dual_condition_partial_false_not_trigger
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_threshold_equal_triggers
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_threshold_equal_triggers
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_level_clamped_to_max
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_level_clamped_to_max
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_empty_rules_no_change
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_empty_rules_no_change
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_rule_without_action_skipped
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_rule_without_action_skipped
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_unknown_device_reported
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_unknown_device_reported
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_invalid_env_aborts
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_invalid_env_aborts
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=conflict_higher_priority_wins
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=conflict_higher_priority_wins
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=persistence_rules_round_trip
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=persistence_rules_round_trip
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_disabled_rule_skipped
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=12
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_disabled_rule_skipped
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=RuleEngineTest
+OHOS_REPORT_STATUS: suiteconsuming=21
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 12, Failure: 0, Error: 0, Pass: 12, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=21
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
