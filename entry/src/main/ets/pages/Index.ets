@@ -44,15 +44,6 @@ interface RuleCardArg {
   index: number;
 }
 
-interface SliderSpec {
-  label: string;
-  unit: string;
-  min: number;
-  max: number;
-  value: number;
-  kind: number;
-}
-
 @Entry
 @Component
 struct Index {
@@ -411,9 +402,9 @@ struct Index {
         Text(`温度 ${this.env.temperature}℃`).fontSize(12).fontColor('#6B7A99')
       }.width('100%')
 
-      this.envRow({ label: '温度', unit: '℃', min: 10, max: 40, value: this.env.temperature, kind: 0 } as SliderSpec)
-      this.envRow({ label: '湿度', unit: '%', min: 20, max: 90, value: this.env.humidity, kind: 1 } as SliderSpec)
-      this.envRow({ label: '光照', unit: 'lx', min: 0, max: 1000, value: this.env.lux, kind: 2 } as SliderSpec)
+      this.envRow('温度', '℃', 10, 40, 0)
+      this.envRow('湿度', '%', 20, 90, 1)
+      this.envRow('光照', 'lx', 0, 1000, 2)
     }
     .width('100%')
     .padding(14)
@@ -421,23 +412,33 @@ struct Index {
     .borderRadius(16)
   }
 
+  envValue(kind: number): number {
+    if (kind === 0) {
+      return this.env.temperature;
+    }
+    if (kind === 1) {
+      return this.env.humidity;
+    }
+    return this.env.lux;
+  }
+
   @Builder
-  envRow(spec: SliderSpec) {
+  envRow(label: string, unit: string, min: number, max: number, kind: number) {
     Column({ space: 2 }) {
       Row() {
-        Text(spec.label).fontSize(13).fontColor('#3B4A63')
+        Text(label).fontSize(13).fontColor('#3B4A63')
         Blank()
-        Text(`${spec.value}${spec.unit}`).fontSize(13).fontWeight(FontWeight.Medium).fontColor('#2E5BFF')
+        Text(`${this.envValue(kind)}${unit}`).fontSize(13).fontWeight(FontWeight.Medium).fontColor('#2E5BFF')
       }.width('100%')
 
-      Slider({ value: spec.value, min: spec.min, max: spec.max, step: 1 })
+      Slider({ value: this.envValue(kind), min: min, max: max, step: 1 })
         .blockColor('#D6E0FF')
         .trackColor('#EEF2FF')
         .selectedColor('#2E5BFF')
         .onChange((v: number, mode: SliderChangeMode) => {
-          if (spec.kind === 0) {
+          if (kind === 0) {
             this.env = { temperature: Math.round(v), humidity: this.env.humidity, lux: this.env.lux } as EnvData;
-          } else if (spec.kind === 1) {
+          } else if (kind === 1) {
             this.env = { temperature: this.env.temperature, humidity: Math.round(v), lux: this.env.lux } as EnvData;
           } else {
             this.env = {
