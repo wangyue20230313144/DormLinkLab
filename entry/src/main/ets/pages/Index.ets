@@ -481,7 +481,7 @@ struct Index {
             .onClick(() => {
               this.applyScenario(item);
             })
-          }, (item: Scenario) => item.id)
+          }, (item: Scenario) => `${item.id}-${this.activeScenario === item.id}`)
         }
       }
       .scrollable(ScrollDirection.Horizontal)
@@ -533,7 +533,7 @@ struct Index {
         }
         .width('100%')
         .padding({ top: 6, bottom: 6 })
-      }, (item: DeviceState) => item.id)
+      }, (item: DeviceState) => `${item.id}-${item.on}-${item.level}`)
     }
     .width('100%')
     .padding(14)
@@ -694,7 +694,7 @@ struct Index {
 
         ForEach(this.rules, (item: AutoRule, index: number) => {
           this.buildRuleCard({ item: item, index: index } as RuleCardArg)
-        }, (item: AutoRule) => item.id)
+        }, (item: AutoRule) => `${item.id}-${item.enabled}-${item.priority}`)
         Blank().height(20)
       }
       .width('100%')
