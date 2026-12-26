@@ -10,3 +10,8 @@
 /.clang-tidy
 **/.test
 /.appanalyzer
+/*.log
+/.emu_out*.log
+/.emu_out2.log
+/docs/*.log
+*.log.err
